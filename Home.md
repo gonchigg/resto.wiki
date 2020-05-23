@@ -12,9 +12,12 @@ resto.departures = Resto.giveme_departures(resto)             #Departures of the
 ```
 ### After the current state of the resto and queue is loaded it starts the simulation. It loops overtime advancing **step** minutes.
 ```python
+import datetime # module for handling time values
+
 now = datetime.datetime.today() #current time
 while now < now_max:
-    ... #do simulation
-    now += datetime.timedelta(minutes=step)
+    # ... do simulation
+    # ... calculate probabilities
+    now += datetime.timedelta(minutes=step) #advance step minutes
 ```
 

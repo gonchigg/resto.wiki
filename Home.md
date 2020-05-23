@@ -1,7 +1,7 @@
 # There are two main objects, Queue and Resto.
 ### These are initialized at the opening of the shop with the following commands.
 ```python
-import Resto
+import Resto # Where main classes Resto and Queue are defined
 resto = Resto.load_resto() #Loads all Tables and their current status.
 queue = Resto.load_queue() #Loads all the Clients and the Queue status.
 ```

@@ -8,7 +8,7 @@ queue = Resto.load_queue() #Loads all the Clients and the Queue status.
 ```
 ### After initializing the resto and the queue, the behavior of the clients arriving and the time they stay on the tables is pre-calculated. This is done in the following two lines.
 ```python
-# both arrivals and departures are simulated statistically following defined probability functions
+#Both arrivals and departures are simulated statistically following defined probability functions
 queue.arrivals_register = Resto.giveme_arrivals(resto.tables) #Arrivals are simulated and store in the queue.
 resto.departures = Resto.giveme_departures(resto)             #Departures of the tables is simulated and store in resto.
 ```

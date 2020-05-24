@@ -28,6 +28,11 @@ while now < now_max:
     now += datetime.timedelta(minutes=step) #advance step minutes
 ```
 ### Simulation
-
+The simulation has three main events, the arrival of new clients at the queue, the departure of clients that were arranged in tables, and the sit of clients who were at the queue and a new space has been created for them.
+```python
+queue.update_arrivals(now=now, verbose=False) #See if new clients have arrived to the queue.
+resto.update_departures(now, verbose=False)   #See if any of the clients that where sit have departure.
+resto.update_sits(queue, now, verbose=False)  #Sit the clients in the queue who have a free space for them.
+```
 ### Calculating probabilities
 
